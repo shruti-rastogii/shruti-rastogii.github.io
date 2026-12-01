@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shruti Rastogi | Prospective MS CS Applicant</title>
+  <meta name="description" content="Personal academic and portfolio website of Shruti Rastogi - prospective MS CS applicant focusing on Graph Theory and AI." />
+  <style>
+    :root {
+      --bg: #fdfdfd;
+      --text: #212529;
+      --text-muted: #595959;
+      --primary: #1a56db;
+      --primary-hover: #0e3a99;
+      --card-bg: #f8fafc;
+      --border: #e2e8f0;
+      --tag-bg: #edf2f7;
+      --tag-text: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background-color: var(--bg);
+      padding: 40px 20px;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 28px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 32px;
+    }
+    .profile-img {
+      width: 135px;
+      height: 135px;
+      border-radius: 50%;
+      object-fit: cover;
+      background: #e2e8f0;
+      flex-shrink: 0;
+      border: 2px solid var(--border);
+    }
+    .header-info h1 { font-size: 2.1rem; color: #0f172a; margin-bottom: 4px; font-weight: 700; }
+    .header-info .tagline { font-size: 1.05rem; color: var(--primary); font-weight: 600; margin-bottom: 6px; }
+    .header-info .sub-bio { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 10px; }
+    .links a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 500;
+      margin-right: 14px;
+      display: inline-block;
+    }
+    .links a:hover { text-decoration: underline; color: var(--primary-hover); }
+
+    section { margin-bottom: 36px; }
+    h2 {
+      font-size: 1.35rem;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 6px;
+      margin-bottom: 16px;
+      color: #0f172a;
+    }
+
+    .item { margin-bottom: 22px; }
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-weight: 600;
+      font-size: 1.05rem;
+      color: #0f172a;
+    }
+    .date { color: var(--text-muted); font-size: 0.88rem; font-weight: normal; }
+    .role { color: var(--text-muted); font-style: italic; font-size: 0.95rem; margin-bottom: 5px; }
+    ul.item-bullets { margin-left: 20px; font-size: 0.95rem; margin-top: 6px; }
+    ul.item-bullets li { margin-bottom: 5px; }
+
+    .project-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      padding: 18px;
+      border-radius: 8px;
+      margin-bottom: 18px;
+    }
+    .project-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 4px;
+    }
+    .project-card h3 { font-size: 1.08rem; color: #0f172a; font-weight: 600; }
+    .project-card p { font-size: 0.94rem; margin-top: 5px; }
+    .tags { margin-top: 10px; display: flex; gap: 6px; flex-wrap: wrap; }
+    .tag {
+      background: var(--tag-bg);
+      color: var(--tag-text);
+      font-size: 0.78rem;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    .award-item {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.95rem;
+      padding: 4px 0;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      padding-top: 20px;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="profile.jpg" alt="Shruti Rastogi" class="profile-img" />
+      <div class="header-info">
+        <h1>Shruti Rastogi</h1>
+        <div class="tagline">Prospective MS CS Applicant &bull; Graph Theory &times; Artificial Intelligence</div>
+        <div class="sub-bio">Software Engineer at Google &bull; M.Sc. Mathematics &amp; B.E. Computer Science, BITS Pilani</div>
+        <div class="links">
+          <a href="mailto:shruti.kuku@gmail.com">Email</a>
+          <a href="https://github.com/shruti-rastogii" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/shrutirastogii/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="resume.pdf" target="_blank">CV (PDF)</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I graduated from BITS Pilani, K. K. Birla Goa Campus with a dual degree in Mathematics and Computer Science (Minor in Data Science). Currently, I am a Software Engineer at Google working on large-scale distributed graph synchronization and petabyte-scale telemetry pipelines.
+      </p>
+      <p style="margin-top: 10px;">
+        My research interests lie at the convergence of <strong>Graph Theory and Artificial Intelligence</strong>. I am broadly fascinated by how combinatorial structure, spectral graph theory, and compact routing schemes inform modern AI architectures—such as Graph Neural Networks (GNNs), large-scale knowledge and lineage graph representations, and structured reasoning in foundation models. I am also deeply committed to fostering diversity and inclusion across tech spaces.
+      </p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-header">
+          <span>BITS Pilani, K. K. Birla Goa Campus</span>
+          <span class="date">Aug 2019 – Jun 2024</span>
+        </div>
+        <div class="role">M.Sc. (Hons.) Mathematics &amp; B.E. (Hons.) Computer Science &bull; Minor in Data Science</div>
+        <p style="font-size: 0.95rem;"><strong>CGPA: 9.00 / 10.00</strong> &bull; Ranked 2nd in the Department of Mathematics (Top 3%)</p>
+        <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 4px;">
+          <strong>Relevant Coursework:</strong> Design & Analysis of Algorithms, Theory of Computation, Graphs & Networks, Linear Algebra, Optimization, Probability & Stochastic Processes, Machine Learning, Artificial Intelligence, Operating Systems, Compiler Construction, Computer Networks.
+        </p>
+      </div>
+    </section>
+
+    <section id="research">
+      <h2>Research &amp; Academic Projects</h2>
+
+      <div class="project-card">
+        <div class="project-card-header">
+          <h3>Graph Spanners &amp; Compact Routing Schemes (Undergraduate Thesis)</h3>
+          <span class="date">Jul – Dec 2023</span>
+        </div>
+        <div class="role">Advisor: Prof. Keerti Choudhary &bull; Theoretical Computer Science</div>
+        <p>
+          Investigated additive and hybrid graph spanners as well as distance oracles for compact routing in networks. Designed a (1+&epsilon;, 2)-stretch compact routing scheme using sublinear table size and O(1) tree routing. Delivered an invited presentation at the <em>CS Theory Winter School 2023, IIT Delhi</em>.
+        </p>
+        <div class="tags">
+          <span class="tag">Graph Spanners</span>
+          <span class="tag">Compact Routing</span>
+          <span class="tag">Distance Oracles</span>
+          <span class="tag">Combinatorial Optimization</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-card-header">
+          <h3>Double Roman Domination in Graph Theory</h3>
+          <span class="date">Jan – Dec 2022</span>
+        </div>
+        <div class="role">Advisor: Prof. Tarkeshwar Singh (Erdős No. 2)</div>
+        <p>
+          Derived tight theoretical bounds and established structural invariants for the double Roman domination number of tree classes and complement graphs. Selected as the sole undergraduate presenter at the <em>International Conference on Graphs, Networks, and Combinatorics (ICGNC) 2023</em>.
+        </p>
+        <div class="tags">
+          <span class="tag">Domination Theory</span>
+          <span class="tag">Structural Graph Theory</span>
+          <span class="tag">Combinatorics</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-card-header">
+          <h3>Spatio-Temporal Graph Modeling &amp; Disease Dynamics (Facebook Strainflow)</h3>
+          <span class="date">May 2022 – Feb 2023</span>
+        </div>
+        <div class="role">Advisor: Dr. Tavpritesh Sethi &bull; IIIT Delhi</div>
+        <p>
+          Engineered graph models correlating district-level mobility datasets with localized Covid-19 variant emergence. Designed dynamic network visual representations capturing multi-scale human mobility flows. Recognized as Top Contributor (Oct 2022).
+        </p>
+        <div class="tags">
+          <span class="tag">Graph Modeling</span>
+          <span class="tag">Elasticsearch/ELK</span>
+          <span class="tag">Epidemic Modeling</span>
+          <span class="tag">Data Science</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Industry Experience</h2>
+
+      <div class="item">
+        <div class="item-header">
+          <span>Google</span>
+          <span class="date">Jul 2024 – Present</span>
+        </div>
+        <div class="role">Software Engineer &bull; Distributed Systems, C++, SQL, TypeScript</div>
+        <ul class="item-bullets">
+          <li><strong>Real-Time Lineage Graph:</strong> Architected an asynchronous event-streaming pipeline across 20+ write APIs for Google's AI Supply Chain Lineage Graph, reducing P99 graph synchronization latency from 24h to &lt;2m.</li>
+          <li><strong>NL2SQL for LLMs:</strong> Engineered an online schema-flattening layer boosting LLM natural-language-to-SQL recall by ~25 percentage points. Designed an AST and Gemini column-join extraction pipeline for agent tooling.</li>
+          <li><strong>Petabyte-Scale Telemetry:</strong> Scaled BigQuery multi-regional telemetry parallelism by 3x globally (~1.8B daily rows) and deployed Reed-Solomon erasure coding to reallocate 12 PiB of distributed disk quota.</li>
+          <li><strong>Systems Reliability:</strong> Built a dual-tier authorization cache absorbing 200K+ QPS spikes, cutting incident rates by 88%. Certified Google C++ Readability Reviewer.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span>Apple</span>
+          <span class="date">Jan – Jun 2024</span>
+        </div>
+        <div class="role">Software Engineer Intern &bull; Generative AI, Developer Experience</div>
+        <ul class="item-bullets">
+          <li>Constructed automated LLM evaluation harnesses using HumanEval and MBPP to evaluate and benchmark open-source code-generation models on latency, accuracy, and hallucination rates.</li>
+          <li>Synthesized 1,000+ targeted 'fill-in-the-middle' evaluation benchmarks in Java and Python.</li>
+          <li>Built a GenAI PR assistant summarizing differential code changes and identifying security vulnerabilities for 200+ engineers.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span>Microsoft</span>
+          <span class="date">May – Jul 2023</span>
+        </div>
+        <div class="role">Software Engineer Intern &bull; Azure Cognitive Search</div>
+        <ul class="item-bullets">
+          <li>Built an automated data validation and testing suite for Azure Cognitive Search pipelines, increasing test coverage to &gt;90% across nested schemas with 500+ fields.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="honors">
+      <h2>Selected Honors &amp; Fellowships</h2>
+      <div class="award-item">
+        <span><strong>Department Rank 2 (Top 3%)</strong>, Dept. of Mathematics, BITS Pilani Goa</span>
+        <span class="date">2024</span>
+      </div>
+      <div class="award-item">
+        <span><strong>Google Research Week</strong>, Selected Student Cohort</span>
+        <span class="date">2024</span>
+      </div>
+      <div class="award-item">
+        <span><strong>Mantra Award for Social Leadership</strong>, BITS Goa</span>
+        <span class="date">2023</span>
+      </div>
+      <div class="award-item">
+        <span><strong>CS Theory Winter School</strong>, Selected Participant (Top 50 nationwide), IIT Delhi</span>
+        <span class="date">2022</span>
+      </div>
+      <div class="award-item">
+        <span><strong>Merit &amp; Merit-cum-Need Scholarship</strong>, BITS Pilani (All Semesters)</span>
+        <span class="date">2019 – 2024</span>
+      </div>
+    </section>
+
+    <section id="leadership">
+      <h2>Leadership &amp; Community Service</h2>
+      <p style="font-size: 0.95rem; margin-bottom: 8px;">
+        <strong>BITS Goa Women in Tech:</strong> Directed a mentorship program pairing 30 female mentors with 100+ mentees; organized technical workshops on research and graduate school admissions.
+      </p>
+      <p style="font-size: 0.95rem; margin-bottom: 8px;">
+        <strong>Teaching Assistant:</strong> Led office hours, lab tutorials, and grading for 400+ undergraduates in Discrete Mathematics, Object-Oriented Programming, and Data Structures.
+      </p>
+      <p style="font-size: 0.95rem;">
+        <strong>Nirmaan (Social Impact):</strong> Directed rural education and healthcare initiatives across Goan villages; organized learning sessions at the Disha Special School for differently-abled students.
+      </p>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Shruti Rastogi &bull; Hosted on GitHub Pages</p>
+    </footer>
+  </div>
+</body>
+</html>
